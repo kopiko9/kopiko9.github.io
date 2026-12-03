@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects | Meirzhan Juldassov</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="brand">Meirzhan <span>Juldassov</span></a>
+      <nav aria-label="Main Navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html" class="active">Projects</a></li>
+          <li><a href="cv.html">CV</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section-card">
+      <span class="badge">GEN1203 Portfolio</span>
+      <h1>Course Projects</h1>
+      <p>
+        Below are two spreadsheet and data analysis assignments I completed for <strong>GEN1203: Business Computer and AI Applications</strong> at KIMEP University.
+      </p>
+    </section>
+
+    <article class="project-item">
+      <div class="project-meta">Project 1 &middot; Assignment 1</div>
+      <h2>Spreadsheet Data Cleaning &amp; Layout Standardization</h2>
+      <div class="project-img-wrapper">
+        <img src="images/assignment1-screenshot.png" alt="Screenshot of Assignment 1 cleaned spreadsheet and lookup formulas">
+      </div>
+      <p>
+        <strong>Question:</strong> How can a raw, inconsistently formatted operational table be restructured into a reliable report that prevents input errors and automates category lookups?
+        <strong>What I did:</strong> I standardized the spreadsheet layout, cleaned irregular text entries with <code>TRIM</code>, implemented <code>Data Validation</code> dropdown rules, and connected summary fields using <code>VLOOKUP</code> and <code>SUMIFS</code> formulas.
+        <strong>What I found:</strong> Cleaning formatting inconsistencies and automating lookups eliminated manual calculation errors and produced dynamic category totals that update automatically whenever source records change.
+      </p>
+    </article>
+
+    <article class="project-item">
+      <div class="project-meta">Project 2 &middot; Assignment 2</div>
+      <h2>Tulpar Electronics Sales Data Audit &amp; PivotTable Analysis</h2>
+      <div class="project-img-wrapper">
+        <img src="images/assignment2-screenshot.png" alt="Screenshot of Assignment 2 Tulpar Electronics PivotTable and revenue summary">
+      </div>
+      <p>
+        <strong>Question:</strong> What data quality issues existed in the Tulpar Electronics sales log, and how did net revenue perform across product categories and regions after cleaning?
+        <strong>What I did:</strong> I audited the dataset to identify and remove duplicate order rows, standardized inconsistent product codes, and built Excel formulas alongside PivotTables to summarize total revenue by product category and sales region.
+        <strong>What I found:</strong> Removing duplicate transactions corrected inflated raw sales figures and revealed which product categories and regional markets generated the strongest actual revenue contribution.
+      </p>
+    </article>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Meirzhan Juldassov &middot; Bachelor of Finance, KIMEP University</p>
+  </footer>
+</body>
+</html>
